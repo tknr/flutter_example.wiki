@@ -13,3 +13,5 @@
 [Dart/FlutterのローカルDBの比較 \- のんびり精進](https://kabochapo.hateblo.jp/entry/2020/02/01/144411)
 
 [【Flutter】 Drift の基本的な使い方解説 \- 週刊Flutter大学](https://blog.flutteruniv.com/flutter-drift/)
+
+[【Flutter】ローカル DB パッケージの Isar Database の使い方](https://zenn.dev/flutteruniv_dev/articles/20220607-061331-flutter-isar)
