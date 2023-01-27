@@ -1,5 +1,11 @@
 [Flutter for React Native developers \| Flutter](https://docs.flutter.dev/get-started/flutter-for/react-native-devs)
 
+[Effective Dartまとめ \- Qiita](https://qiita.com/mkosuke/items/42c19d7edbf111f7fb71)
+
 [susatthi/flutter\-sample\-isar: Isar Database のサンプルアプリ](https://github.com/susatthi/flutter-sample-isar)
 
 [【Flutter】ローカル DB パッケージの Isar Database の使い方](https://zenn.dev/flutteruniv_dev/articles/20220607-061331-flutter-isar)
+
+[SQLiteでのデータ永続化 \| Flutter Doc JP](https://flutter.ctrnost.com/logic/sqlite/)
+
+[【Flutter】sqfliteの使い方 \- すらぼうの開発ノート](https://note-tmk.hatenablog.com/entry/2022/08/18/112611)
