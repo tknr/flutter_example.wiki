@@ -2,6 +2,8 @@
 
 [Effective Dartまとめ \- Qiita](https://qiita.com/mkosuke/items/42c19d7edbf111f7fb71)
 
+[開発効率が上がるFlutter x Android StudioのTips集 \- Qiita](https://qiita.com/akatsuki174/items/d66fa84fe51aa2d9a1a6)
+
 [susatthi/flutter\-sample\-isar: Isar Database のサンプルアプリ](https://github.com/susatthi/flutter-sample-isar)
 
 [【Flutter】ローカル DB パッケージの Isar Database の使い方](https://zenn.dev/flutteruniv_dev/articles/20220607-061331-flutter-isar)
