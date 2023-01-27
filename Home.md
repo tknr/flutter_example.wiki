@@ -31,3 +31,5 @@ FlutterでAndroidのリリース用APKをビルドする前の準備いろいろ
 [Flutterでこなれた感じのUIを作るコツ](https://zenn.dev/sugitlab/articles/d49a056941d511)
 
 [Flutter アプリを「退屈なアプリ」から「見栄えの良いアプリ」に変える](https://codelabs.developers.google.com/codelabs/flutter-boring-to-beautiful?hl=ja#0)
+
+[Flutter StudioでアプリのUIをつくろう！｜TechRacho by BPS株式会社](https://techracho.bpsinc.jp/wingdoor/2020_04_15/90564)
