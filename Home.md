@@ -17,3 +17,5 @@
 [【Flutter】ローカル DB パッケージの Isar Database の使い方](https://zenn.dev/flutteruniv_dev/articles/20220607-061331-flutter-isar)
 
 [Flutter StatefulWidgetのライフサイクル \- Qiita](https://qiita.com/kurun_pan/items/116288b8ab2c409d2ee5)
+
+[Flutterアプリのライフサイクル \- Qiita](https://qiita.com/kurun_pan/items/0c6de1313844a8cc1603)
