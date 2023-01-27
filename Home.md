@@ -9,3 +9,5 @@
 [SQLiteでのデータ永続化 \| Flutter Doc JP](https://flutter.ctrnost.com/logic/sqlite/)
 
 [【Flutter】sqfliteの使い方 \- すらぼうの開発ノート](https://note-tmk.hatenablog.com/entry/2022/08/18/112611)
+
+[Dart/FlutterのローカルDBの比較 \- のんびり精進](https://kabochapo.hateblo.jp/entry/2020/02/01/144411)
