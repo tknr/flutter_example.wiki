@@ -12,6 +12,8 @@
 
 [Flutterのネイティブ側からマテリアル・アイコンを使う \- Qiita](https://qiita.com/najeira/items/632ac90a0f3f80e569d3)
 
+[【Flutter】『三』（ハンバーガーボタン）のアイコンの出し方 : としおの読書生活](http://www.toshioblog.com/archives/27211375.html)
+
 ## effect
 
 [【Flutter】Rippleエフェクトを試す \- エキサイト TechBlog\.](https://tech.excite.co.jp/entry/2022/12/19/121127)
