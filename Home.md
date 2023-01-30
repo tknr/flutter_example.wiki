@@ -21,3 +21,5 @@
 [【Flutter】Drawerを使い、ハンバーガーメニューを作成する](https://www.azukipan.com/posts/flutter-hamuburger-menu/)
 
 [Flutter の Widget をコードを動かしながら学ぶ ListTile編 \| DevelopersIO](https://dev.classmethod.jp/articles/intro_flutter_widget_list_tile/)
+
+[FlutterでREST APIを叩いて取得したデータを表示してみた \| DevelopersIO](https://dev.classmethod.jp/articles/flutter-rest-api/)
