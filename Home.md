@@ -9,3 +9,5 @@
 [【Dart】Factory Constructorをかんたんに理解する](https://zenn.dev/10_tofu_01/articles/cb0c21f18f78da)
 
 [flutter/samples: A collection of Flutter examples and demos](https://github.com/flutter/samples)
+
+[長めだけどたぶんわかりやすいBLoCパターンの解説 \- Qiita](https://qiita.com/kabochapo/items/8738223894fb74f952d3)
