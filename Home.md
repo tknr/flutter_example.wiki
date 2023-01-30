@@ -37,3 +37,5 @@ FlutterでAndroidのリリース用APKをビルドする前の準備いろいろ
 [Flutter StudioでアプリのUIをつくろう！｜TechRacho by BPS株式会社](https://techracho.bpsinc.jp/wingdoor/2020_04_15/90564)
 
 [Flutter入門のためのDart入門 \- Qiita](https://qiita.com/teradonburi/items/913fb8c311b9f2bdb1dd)
+
+[【Dart】Factory Constructorをかんたんに理解する](https://zenn.dev/10_tofu_01/articles/cb0c21f18f78da)
