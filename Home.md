@@ -11,3 +11,5 @@
 [flutter/samples: A collection of Flutter examples and demos](https://github.com/flutter/samples)
 
 [長めだけどたぶんわかりやすいBLoCパターンの解説 \- Qiita](https://qiita.com/kabochapo/items/8738223894fb74f952d3)
+
+[【Flutter】色んな状態管理で作ってみよう ②BLoC編](https://zenn.dev/heyhey1028/articles/56692d24493f63)
