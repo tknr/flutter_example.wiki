@@ -49,3 +49,5 @@ FlutterでAndroidのリリース用APKをビルドする前の準備いろいろ
 [Effective Dartまとめ \- Qiita](https://qiita.com/mkosuke/items/42c19d7edbf111f7fb71)
 
 [flutter/samples: A collection of Flutter examples and demos](https://github.com/flutter/samples)
+
+[【Flutter】Rippleエフェクトを試す \- エキサイト TechBlog\.](https://tech.excite.co.jp/entry/2022/12/19/121127)
