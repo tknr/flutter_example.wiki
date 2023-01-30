@@ -53,3 +53,5 @@ FlutterでAndroidのリリース用APKをビルドする前の準備いろいろ
 [【Flutter】Rippleエフェクトを試す \- エキサイト TechBlog\.](https://tech.excite.co.jp/entry/2022/12/19/121127)
 
 [Flutterのネイティブ側からマテリアル・アイコンを使う \- Qiita](https://qiita.com/najeira/items/632ac90a0f3f80e569d3)
+
+[\[Flutter\]画面遷移のやり方 \- Qiita](https://qiita.com/kono-hiroki/items/b1a8f19dfab371e7816d)
