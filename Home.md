@@ -51,3 +51,5 @@ FlutterでAndroidのリリース用APKをビルドする前の準備いろいろ
 [flutter/samples: A collection of Flutter examples and demos](https://github.com/flutter/samples)
 
 [【Flutter】Rippleエフェクトを試す \- エキサイト TechBlog\.](https://tech.excite.co.jp/entry/2022/12/19/121127)
+
+[Flutterのネイティブ側からマテリアル・アイコンを使う \- Qiita](https://qiita.com/najeira/items/632ac90a0f3f80e569d3)
