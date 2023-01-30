@@ -45,3 +45,5 @@ FlutterでAndroidのリリース用APKをビルドする前の準備いろいろ
 [\[flutter\]driftを触ってみる](https://zenn.dev/8yabusa/scraps/431f08073d9b16)
 
 [Icons class \- material library \- Dart API](https://api.flutter.dev/flutter/material/Icons-class.html)
+
+[Effective Dartまとめ \- Qiita](https://qiita.com/mkosuke/items/42c19d7edbf111f7fb71)
