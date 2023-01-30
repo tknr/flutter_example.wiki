@@ -14,6 +14,8 @@
 
 [【Flutter】『三』（ハンバーガーボタン）のアイコンの出し方 : としおの読書生活](http://www.toshioblog.com/archives/27211375.html)
 
+[Line Awesome — Free Beautiful Icon Font](https://icons8.com/line-awesome)
+
 ## effect
 
 [【Flutter】Rippleエフェクトを試す \- エキサイト TechBlog\.](https://tech.excite.co.jp/entry/2022/12/19/121127)
