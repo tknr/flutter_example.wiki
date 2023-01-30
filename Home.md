@@ -17,3 +17,7 @@
 [【Flutter】flutter\_blocについてまとめる \- パンくんのプログラミング日記](http://skmkuma.com/%E3%80%90flutter%E3%80%91flutter_bloc%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6%E3%81%BE%E3%81%A8%E3%82%81%E3%82%8B/)
 
 [【Flutter / Dart】Singleton（シングルトン）パターンの実装 \- すらぼうの開発ノート](https://note-tmk.hatenablog.com/entry/2022/08/18/231752)
+
+[【Flutter】Drawerを使い、ハンバーガーメニューを作成する](https://www.azukipan.com/posts/flutter-hamuburger-menu/)
+
+[Flutter の Widget をコードを動かしながら学ぶ ListTile編 \| DevelopersIO](https://dev.classmethod.jp/articles/intro_flutter_widget_list_tile/)
