@@ -39,3 +39,5 @@ FlutterでAndroidのリリース用APKをビルドする前の準備いろいろ
 [Flutter入門のためのDart入門 \- Qiita](https://qiita.com/teradonburi/items/913fb8c311b9f2bdb1dd)
 
 [【Dart】Factory Constructorをかんたんに理解する](https://zenn.dev/10_tofu_01/articles/cb0c21f18f78da)
+
+[driftを使ってToDoアプリを作ってみる](https://zenn.dev/asano369/articles/7efdd3300aa735)
