@@ -27,3 +27,5 @@
 [【Flutter】ネットワークから取得した画像をキャッシュして表示を高速化する【cached\_network\_image】](https://zenn.dev/flutteruniv_dev/articles/20220615-160504-flutter-cached-network-image-test)
 
 [cached\_network\_image \| Flutter Package](https://pub.dev/packages/cached_network_image)
+
+[【Flutter】CIの実行時間を63%削減した話をしようか \| 技術は熱いうちに打て！](https://blog.dalt.me/3249)
