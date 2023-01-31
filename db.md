@@ -28,3 +28,5 @@
 [Writing queries](https://drift.simonbinder.eu/docs/getting-started/writing_queries/#upserts)
 
 [Migrations](https://drift.simonbinder.eu/docs/advanced-features/migrations/)
+
+[Dart tables](https://drift.simonbinder.eu/docs/getting-started/advanced_dart_tables/#datetime-options)
