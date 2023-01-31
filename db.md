@@ -26,3 +26,5 @@
 [\[flutter\]driftを触ってみる](https://zenn.dev/8yabusa/scraps/431f08073d9b16)
 
 [Writing queries](https://drift.simonbinder.eu/docs/getting-started/writing_queries/#upserts)
+
+[Migrations](https://drift.simonbinder.eu/docs/advanced-features/migrations/)
