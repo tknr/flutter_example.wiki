@@ -45,3 +45,5 @@
 [Flutterで非同期通信に対応したListViewの無限スクロールを実装する \| ZUMA Lab](https://zuma-lab.com/posts/flutter-endress-scroll-with-async)
 
 [Future Tech Night \#22 Flutter勉強会より：Flutterアプリのperformance測定と基本的な実装ポイント \| フューチャー技術ブログ](https://future-architect.github.io/articles/20220525a/)
+
+[FlutterのGet startedをRiverpodでやってみたのでStatefulWidgetの場合と比較してみる \- なになれ](https://hi1280.hatenablog.com/entry/2022/10/10/080000)
