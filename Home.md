@@ -39,3 +39,5 @@
 [【神パッケージ】 Riverpod の使い方【Flutter】｜YOTA｜note](https://note.com/mxiskw/n/n5c06bc2dd0d5)
 
 [Riverpod](https://riverpod.dev/ja/)
+
+[【Flutter】画面にローディング（くるくる）を表示する方法｜Flutter広場](https://flutter-square.com/loading-disp/)
