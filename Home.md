@@ -33,3 +33,5 @@
 [BLoCパターンの問題点とScoped Modelとの比較 \- Qiita](https://qiita.com/kabochapo/items/2b992cc00e9f464c1ea9)
 
 [【Flutter】 Provider のススメ｜YOTA｜note](https://note.com/mxiskw/n/na3ff6ffb527a)
+
+[【神パッケージ】 Riverpod の使い方【Flutter】｜YOTA｜note](https://note.com/mxiskw/n/n5c06bc2dd0d5)
