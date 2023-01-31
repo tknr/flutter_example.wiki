@@ -47,3 +47,5 @@
 [Future Tech Night \#22 Flutter勉強会より：Flutterアプリのperformance測定と基本的な実装ポイント \| フューチャー技術ブログ](https://future-architect.github.io/articles/20220525a/)
 
 [FlutterのGet startedをRiverpodでやってみたのでStatefulWidgetの場合と比較してみる \- なになれ](https://hi1280.hatenablog.com/entry/2022/10/10/080000)
+
+[Dartの Null\-aware operatorsについてのまとめ](https://zenn.dev/ymizushi/articles/5ee2c409f8c936)
