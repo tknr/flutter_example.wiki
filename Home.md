@@ -31,3 +31,5 @@
 [【Flutter】CIの実行時間を63%削減した話をしようか \| 技術は熱いうちに打て！](https://blog.dalt.me/3249)
 
 [BLoCパターンの問題点とScoped Modelとの比較 \- Qiita](https://qiita.com/kabochapo/items/2b992cc00e9f464c1ea9)
+
+[【Flutter】 Provider のススメ｜YOTA｜note](https://note.com/mxiskw/n/na3ff6ffb527a)
